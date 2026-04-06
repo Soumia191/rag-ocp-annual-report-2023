@@ -11,7 +11,7 @@ Ce projet présente un pipeline de Retrieval Augmented Generation (RAG) appliqu�
 
 ## Lien GitHub
 
- lien du dépôt GitHub : `https://github.com/votre-utilisateur/votre-projet`
+ lien du dépôt GitHub : ` https://github.com/Soumia191/rag-ocp-annual-report-2023.git`
 
 ## Fonctionnalités
 
